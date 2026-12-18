@@ -1,8 +1,9 @@
-<p align="center">
-  <img src="./hamlock.gif" alt="hamlock" width="100%" />
-</p>
-
 <table align="center" width="100%">
+  <tr>
+    <td colspan="2" align="center">
+      <img src="./hamlock.gif" alt="hamlock" width="100%" />
+    </td>
+  </tr>
   <tr>
     <td width="40%" align="center" valign="middle">
       <img 
