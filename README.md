@@ -1,7 +1,7 @@
 <table align="center" width="100%">
   <tr>
     <td colspan="2" align="center">
-      <img src="./hamlock.gif" alt="hamlock" width="100%" />
+      <img src="./hamlock.svg" alt="hamlock" width="100%" />
     </td>
   </tr>
   <tr>
